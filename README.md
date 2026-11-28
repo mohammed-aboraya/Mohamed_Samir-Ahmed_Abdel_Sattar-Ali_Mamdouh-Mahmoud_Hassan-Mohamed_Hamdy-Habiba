@@ -84,6 +84,135 @@ Phase 2 Deliverables
 - Problem Definition
 - Use Case Diagram
 - ERD
+  ___________________________________________________________________________________________________________________________________________________________________
+Phase -3:
+ Superstore Sales Analysis Project
+ 1. Project Overview
+This project focuses on analyzing Superstore sales data using Microsoft Power BI to understand sales performance, product performance, customer behavior, and geographic distribution.
+The goal is to transform raw data into meaningful insights that support better business decisions.
+___________________________________________
+2. Project Objectives
+- Analyze overall sales performance.
+- Identify the best-performing and lowest-performing regions.
+- Evaluate product and category sales performance.
+- Analyze customer contributions to total sales.
+- Explore sales trends over time.
+- Build interactive dashboards to support data-driven decisions.
+___________________________________________
+ 3. Dataset Description
+The project uses the Superstore Sales Dataset.
+The main data table includes:
+- Order ID
+- Order Date
+- Ship Date
+- Ship Mode
+- Customer ID
+- Customer Name
+- Product ID
+- Product Name
+- Category
+- Sub-Category
+- Sales
+- Segment
+- Country
+- Region
+- State
+- City
+- Postal Code
+
+A separate DateTable was created to support time-based analysis.
+___________________________________________
+4. Data Cleaning and Preparation
+Data preparation was performed using Microsoft Excel and Power Query.
+The process included:
+- Checking and handling missing values.
+- Removing duplicate records where appropriate.
+- Correcting data types.
+- Reviewing column names and data consistency.
+- Preparing the cleaned dataset for analysis.
+___________________________________________
+ 5. Data Modeling
+The project uses two main tables:
+- Clean Data: Contains sales, customer, product, and geographic information.
+- DateTable: Contains date attributes such as Day, Month, Month Number, Quarter, and Year.
+___________________________________________
+Relationship
+`DateTable[Date] (1) → Clean Data[Order Date] (*)`
+The relationship is active and uses single-direction filtering.
+___________________________________________
+6. DAX Measures
+DAX was used to create key performance indicators and analytical measures, including:
+- Total Sales
+- Total Orders
+- Average Order Value
+- Total Customers
+- Total Products
+- Average Sales per Customer
+- Average Shipping Days
+- Sales YTD
+- Sales MTD
+- Sales YoY %
+- Product Sales Rank
+- Customer Sales Rank
+- Product Sales Contribution %
+- Customer Sales Contribution %
+___________________________________________
+ 7. Dashboard Pages
+ 1. Sales Overview
+Provides an overview of sales performance through:
+- Total Sales and Orders KPIs.
+- Sales trends over time.
+- Sales by Region.
+- Sales by Category and Segment.
+- Top 5 Products.
+___________________________________________
+2. Product Analysis
+Focuses on product performance through:
+- Sales by Category and Sub-Category.
+- Top 10 Products.
+- Product sales ranking.
+- Product contribution to total sales.
+___________________________________________
+3. Customer and Geographic Analysis
+Analyzes customer and geographic performance through:
+- Top 5 Customers.
+- Customer sales contribution.
+- Customer sales ranking.
+- Sales distribution by State.
+- Average Sales per Customer.
+___________________________________________
+8. Tools and Technologies
+- Microsoft Excel
+- Power Query
+- Microsoft Power BI
+- DAX
+- GitHub
+___________________________________________
+9. Installation Requirements
+To explore the project, you need:
+- Windows operating system.
+- Microsoft Power BI Desktop.
+- Microsoft Excel (for viewing the cleaned dataset).
+___________________________________________
+10. Setup and Run Instructions
+1. Download or clone this repository.
+2. Open the `Power BI Dashboard` folder.
+3. Open the `.pbix` file using Power BI Desktop.
+4. If required, update the data source path to the location of the cleaned Excel file.
+5. Refresh the data.
+6. Explore the interactive dashboards using the available slicers and filters.
+___________________________________________
+11. Project Deliverables
+- Cleaned dataset.
+- Data model documentation.
+- DAX measures documentation.
+- Interactive Power BI dashboard.
+- Dashboard screenshots.
+- Project insights report.
+___________________________________________  
+Project: Superstore Sales Analysis  
+Program: Digital Egypt Pioneers Initiative (DEPI)  
+Field: Data Analysis
 - DFD Level 0 & Level 1
 - Dashboard Wireframes
 - Technology Stack
